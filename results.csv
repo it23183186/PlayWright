@@ -458,3 +458,94 @@ Singlish
 Sinhala
 මම හෙට එනවා.
 🗑️ Clear","Pass","Daily language usage; Future tense; S (≤30 characters); Accuracy validation"
+"Neg_Fun_0001","Convert negative statement","S","mama enavaa neha.","මම එනවා නෑ.","Singlish ↔ English Translator
+Help
+Switch Typing Language
+Singlish
+Sinhala
+Features
+Word Autocorrect
+Automatically correct common typos in input.
+Singlish Touchpad
+අ
+ආ
+ඇ
+ඈ
+ඉ
+ඊ
+උ
+ඌ
+ඍ
+ඎ
+ඏ
+ඐ
+එ
+ඒ
+ඓ
+ඔ
+ඕ
+ඖ
+ක
+ඛ
+ග
+ඝ
+ඞ
+ඟ
+ච
+ඡ
+ජ
+ඣ
+ඤ
+ට
+ඨ
+ඩ
+ඪ
+ණ
+ඬ
+ත
+ථ
+ද
+ධ
+න
+ඳ
+ප
+ඵ
+බ
+භ
+ම
+ඹ
+ය
+ර
+ල
+ව
+ශ
+ෂ
+ස
+හ
+ෆ
+ළ
+ා
+ැ
+ෑ
+ි
+ී
+ු
+ූ
+ෘ
+ෙ
+ේ
+ෛ
+ො
+ෝ
+ෟ
+ං
+ඃ
+්
+්‍ර
+්‍ය
+⌫
+␣
+Singlish
+Sinhala
+මම එනවා නෙහ.
+🗑️ Clear","Fail","Negative statement; S (≤30 characters); Accuracy validation"
