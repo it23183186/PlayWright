@@ -33,7 +33,3 @@ This project contains automated test cases for evaluating the Singlish-to-Sinhal
 - Do not use the sample test cases from the assignment template.
 - Ensure your Excel test case file is filled out and included in your submission.
 - Make sure your GitHub repository is public and accessible for marking.
-
-## Author
-- [Your Name]
-- Registration Number: [Your Registration Number]
