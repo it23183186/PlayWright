@@ -51,6 +51,11 @@ npx playwright test
 npx playwright show-report
 ```
 
+## Notes
+- Test scripts must cover at least 24 positive and 10 negative scenarios, plus 1 UI scenario.
+- Do not use the sample test cases from the assignment template.
+- Ensure your Excel test case file is filled out and included in your submission.
+- Make sure your GitHub repository is public and accessible for marking.
 ## 🧪 Test Categories
 
 ### Positive Functional Tests (31 tests)
